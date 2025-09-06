@@ -1,5 +1,4 @@
 
-````markdown
 ![TanechFund Banner](https://via.placeholder.com/1200x300.png?text=TanechFund+Project+Wiki)
 
 # TanechFund – Project Wiki
@@ -40,10 +39,8 @@ The goal is to **spend less time reading boring docs** and more time building re
 > ⚠️ The project is currently in early development. Detailed guides will be added later.  
 
 1. Clone the repository:
-   ```bash
    git clone https://github.com/sorydima/TanechFund.git
    cd TanechFund
-````
 
 2. Explore the available templates and scripts (coming soon).
 

@@ -1,6 +1,4 @@
 
-![TanechFund Banner](https://via.placeholder.com/1200x300.png?text=TanechFund+Project+Wiki)
-
 # TanechFund – Project Wiki
 
 ## 📌 Overview
